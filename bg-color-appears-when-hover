@@ -1,0 +1,49 @@
+#col-Xui-IXnDgg .bg,
+#col-cOCGVSZbrw .bg,
+#col-TTrPqIus2H .bg,
+#col-DqCPlWIvGn .bg,
+#col-aYg_fCtbBc .bg,
+#col-6bXsIWXNN9 .bg {
+    transition: opacity 0.3s ease;
+}
+
+#col-Xui-IXnDgg:hover .bg,
+#col-cOCGVSZbrw:hover .bg,
+#col-TTrPqIus2H:hover .bg,
+#col-DqCPlWIvGn:hover .bg,
+#col-aYg_fCtbBc:hover .bg,
+#col-6bXsIWXNN9:hover .bg {
+    opacity: 0 !important;
+}
+
+#sub-heading-g4DcpMssCF,
+#paragraph-qI1NX7Hhs3,
+#sub-heading-OUJyY7XjG6,
+#paragraph-5re3pwsIbX,
+#sub-heading-0nKDhXWu9a,
+#paragraph-OMRpZaI4xM,
+#sub-heading-5WtXMujJRs,
+#paragraph-mA-WNjo_Xs,
+#sub-heading-gkojRXLADz,
+#paragraph-__MMOn7__w,
+#sub-heading-xMfV9JzHXt,
+#paragraph-VFBxXJwPHb {
+    opacity: 0;
+    color: #000000;
+    transition: opacity 0.3s ease;
+}
+
+#col-Xui-IXnDgg:hover #sub-heading-g4DcpMssCF,
+#col-Xui-IXnDgg:hover #paragraph-qI1NX7Hhs3,
+#col-cOCGVSZbrw:hover #sub-heading-OUJyY7XjG6,
+#col-cOCGVSZbrw:hover #paragraph-5re3pwsIbX,
+#col-TTrPqIus2H:hover #sub-heading-0nKDhXWu9a,
+#col-TTrPqIus2H:hover #paragraph-OMRpZaI4xM,
+#col-DqCPlWIvGn:hover #sub-heading-5WtXMujJRs,
+#col-DqCPlWIvGn:hover #paragraph-mA-WNjo_Xs,
+#col-aYg_fCtbBc:hover #sub-heading-gkojRXLADz,
+#col-aYg_fCtbBc:hover #paragraph-__MMOn7__w,
+#col-6bXsIWXNN9:hover #sub-heading-xMfV9JzHXt,
+#col-6bXsIWXNN9:hover #paragraph-VFBxXJwPHb {
+    opacity: 1;
+}
